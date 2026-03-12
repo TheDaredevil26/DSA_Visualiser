@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Merge Sort Visualizer | DSA Expert</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Merge Sort <span class="accent">Visualizer</span></h1>
+            <div class="controls">
+                <div class="input-group">
+                    <input type="text" id="userInput" placeholder="e.g. 50, 20, 100, 80">
+                    <button id="submitInput">Set Array</button>
+                </div>
+                <button id="resetBtn">Random Array</button>
+                <div class="slider-group">
+                    <label>Speed</label>
+                    <input type="range" id="speedRange" min="10" max="550" value="200">
+                </div>
+                <button id="sortBtn" class="primary">Start Sorting</button>
+            </div>
+        </header>
+
+        <main>
+            <section class="visualizer-container" id="visualizer"></section>
+            
+            <aside class="info-panel">
+                <div class="card">
+                    <h3>Algorithm Logic</h3>
+                    <p id="stepDescription">Input 5-10 numbers or generate random.</p>
+                </div>
+                <div class="card math-card">
+                    <h3>Complexity Analysis</h3>
+                    <div class="formula">
+                        $T(n) = 2T(n/2) + O(n)$
+                    </div>
+                    <ul>
+                        <li><strong>Time:</strong> $O(n \log n)$</li>
+                        <li><strong>Space:</strong> $O(n)$</li>
+                    </ul>
+                </div>
+                <div class="card legend">
+                    <h3>Legend</h3>
+                    <div class="legend-item"><span class="box comparison"></span> Comparing</div>
+                    <div class="legend-item"><span class="box active-range"></span> Active Range</div>
+                    <div class="legend-item"><span class="box overwrite"></span> Overwriting</div>
+                    <div class="legend-item"><span class="box sorted"></span> Sorted</div>
+                </div>
+            </aside>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
